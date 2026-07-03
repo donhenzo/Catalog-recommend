@@ -1,0 +1,2446 @@
+{
+  "generated_at": "2026-06-30T12:00:52.775288+00:00",
+  "input_mode": "offline",
+  "policy_validation": "active",
+  "cohort_count": 17,
+  "thresholds": {
+    "core": 0.8,
+    "common": 0.5,
+    "specialist": 0.2,
+    "min_absolute_count": 3,
+    "adoption": 0.04,
+    "min_cohort_size": 5
+  },
+  "candidate_packages": [
+    {
+      "display_name": "Customer Success Contractor Standard",
+      "system_identifier": "AP_Customer Success_Contractor",
+      "cohort": {
+        "department": "Customer Success",
+        "employment_type": "Contractor"
+      },
+      "cohort_size": 5,
+      "direct_entitlements": [],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Customer Success Employee Standard",
+      "system_identifier": "AP_Customer Success_Employee",
+      "cohort": {
+        "department": "Customer Success",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 24,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_CustomerSuccess_Users",
+          "resource_id": "g020",
+          "frequency": 1.0,
+          "absolute_count": 24,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_CS_Tier2_Support",
+          "resource_id": "g031",
+          "frequency": 0.625,
+          "absolute_count": 15,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_CustomerSuccess_Users",
+          "resource_id": "g020",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_CS_Tier2_Support",
+          "resource_id": "g031",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Cybersecurity Employee Standard",
+      "system_identifier": "AP_Cybersecurity_Employee",
+      "cohort": {
+        "department": "Cybersecurity",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 11,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Cybersecurity_Users",
+          "resource_id": "g015",
+          "frequency": 1.0,
+          "absolute_count": 11,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Cybersecurity_Users",
+          "resource_id": "g015",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_Cyber_Admin",
+          "resource_id": "g042",
+          "reason": "Privileged resource"
+        }
+      ],
+      "sub_role_candidates": [
+        {
+          "type": "SPECIALIST",
+          "display_name": "GRP_Cyber_SOC",
+          "resource_id": "g035",
+          "frequency": 0.3636,
+          "absolute_count": 4,
+          "suggested_package_display_name": "Cybersecurity Cyber",
+          "suggested_package_identifier": "AP_Cybersecurity_Cyber",
+          "message": "Held by 4 of 11 members (36.4%) in the Cybersecurity cohort — a consistent subset, not a tenant-wide baseline. Likely a real sub-team. Consider a dedicated access package: AP_Cybersecurity_Cyber."
+        }
+      ],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Data Engineering Employee Standard",
+      "system_identifier": "AP_Data Engineering_Employee",
+      "cohort": {
+        "department": "Data Engineering",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 15,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_DataEngineering_Users",
+          "resource_id": "g013",
+          "frequency": 1.0,
+          "absolute_count": 15,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_DataEng_Pipelines_Core",
+          "resource_id": "g027",
+          "frequency": 0.6,
+          "absolute_count": 9,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_DataEngineering_Users",
+          "resource_id": "g013",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_DataEng_Pipelines_Core",
+          "resource_id": "g027",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Data Science Employee Standard",
+      "system_identifier": "AP_Data Science_Employee",
+      "cohort": {
+        "department": "Data Science",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 13,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_DataScience_Users",
+          "resource_id": "g014",
+          "frequency": 1.0,
+          "absolute_count": 13,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_DataSci_ModelOps",
+          "resource_id": "g028",
+          "frequency": 0.6154,
+          "absolute_count": 8,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_DataScience_Users",
+          "resource_id": "g014",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_DataSci_ModelOps",
+          "resource_id": "g028",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_Office365_2018",
+          "resource_id": "g044",
+          "reason": "Legacy naming pattern"
+        }
+      ],
+      "sub_role_candidates": [
+        {
+          "type": "SPECIALIST",
+          "display_name": "GRP_DataSci_MLPlatform",
+          "resource_id": "g034",
+          "frequency": 0.3846,
+          "absolute_count": 5,
+          "suggested_package_display_name": "Data Science Datasci",
+          "suggested_package_identifier": "AP_Data Science_Datasci",
+          "message": "Held by 5 of 13 members (38.5%) in the Data Science cohort — a consistent subset, not a tenant-wide baseline. Likely a real sub-team. Consider a dedicated access package: AP_Data Science_Datasci."
+        }
+      ],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Facilities Employee Standard",
+      "system_identifier": "AP_Facilities_Employee",
+      "cohort": {
+        "department": "Facilities",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 5,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Facilities_Users",
+          "resource_id": "g025",
+          "frequency": 1.0,
+          "absolute_count": 5,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Facilities_Users",
+          "resource_id": "g025",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Finance Employee Standard",
+      "system_identifier": "AP_Finance_Employee",
+      "cohort": {
+        "department": "Finance",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 12,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Finance_Users",
+          "resource_id": "g021",
+          "frequency": 1.0,
+          "absolute_count": 12,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Finance_Reporting",
+          "resource_id": "g030",
+          "frequency": 0.5833,
+          "absolute_count": 7,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Finance_Users",
+          "resource_id": "g021",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_Finance_Reporting",
+          "resource_id": "g030",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_Finance_Admin",
+          "resource_id": "g040",
+          "reason": "Privileged resource"
+        }
+      ],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "HR Employee Standard",
+      "system_identifier": "AP_HR_Employee",
+      "cohort": {
+        "department": "HR",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 10,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_HR_Users",
+          "resource_id": "g022",
+          "frequency": 1.0,
+          "absolute_count": 10,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_HR_HRIS",
+          "resource_id": "g033",
+          "frequency": 0.6,
+          "absolute_count": 6,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_HR_Users",
+          "resource_id": "g022",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_HR_HRIS",
+          "resource_id": "g033",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_HR_Admin",
+          "resource_id": "g043",
+          "reason": "Privileged resource"
+        }
+      ],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Legal Employee Standard",
+      "system_identifier": "AP_Legal_Employee",
+      "cohort": {
+        "department": "Legal",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 6,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Legal_Users",
+          "resource_id": "g023",
+          "frequency": 1.0,
+          "absolute_count": 6,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Legal_Users",
+          "resource_id": "g023",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_OldVPN_Legacy",
+          "resource_id": "g045",
+          "reason": "Legacy naming pattern"
+        }
+      ],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Marketing Employee Standard",
+      "system_identifier": "AP_Marketing_Employee",
+      "cohort": {
+        "department": "Marketing",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 16,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Marketing_Users",
+          "resource_id": "g019",
+          "frequency": 1.0,
+          "absolute_count": 16,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Marketing_Analytics",
+          "resource_id": "g032",
+          "frequency": 0.625,
+          "absolute_count": 10,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Marketing_Users",
+          "resource_id": "g019",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_Marketing_Analytics",
+          "resource_id": "g032",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_Deprecated_Slack",
+          "resource_id": "g047",
+          "reason": "Legacy naming pattern"
+        }
+      ],
+      "sub_role_candidates": [
+        {
+          "type": "SPECIALIST",
+          "display_name": "GRP_Marketing_Paid",
+          "resource_id": "g037",
+          "frequency": 0.375,
+          "absolute_count": 6,
+          "suggested_package_display_name": "Marketing Paid",
+          "suggested_package_identifier": "AP_Marketing_Paid",
+          "message": "Held by 6 of 16 members (37.5%) in the Marketing cohort — a consistent subset, not a tenant-wide baseline. Likely a real sub-team. Consider a dedicated access package: AP_Marketing_Paid."
+        }
+      ],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Operations Employee Standard",
+      "system_identifier": "AP_Operations_Employee",
+      "cohort": {
+        "department": "Operations",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 14,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Operations_Users",
+          "resource_id": "g024",
+          "frequency": 1.0,
+          "absolute_count": 14,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Operations_Users",
+          "resource_id": "g024",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        },
+        {
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_3"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [
+        {
+          "type": "SPECIALIST",
+          "display_name": "GRP_Ops_Logistics",
+          "resource_id": "g039",
+          "frequency": 0.3571,
+          "absolute_count": 5,
+          "suggested_package_display_name": "Operations Ops",
+          "suggested_package_identifier": "AP_Operations_Ops",
+          "message": "Held by 5 of 14 members (35.7%) in the Operations cohort — a consistent subset, not a tenant-wide baseline. Likely a real sub-team. Consider a dedicated access package: AP_Operations_Ops."
+        }
+      ],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Product Employee Standard",
+      "system_identifier": "AP_Product_Employee",
+      "cohort": {
+        "department": "Product",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 13,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Product_Users",
+          "resource_id": "g017",
+          "frequency": 1.0,
+          "absolute_count": 13,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Product_Users",
+          "resource_id": "g017",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_AllEngineers_2020",
+          "resource_id": "g046",
+          "reason": "Legacy naming pattern"
+        }
+      ],
+      "sub_role_candidates": [
+        {
+          "type": "SPECIALIST",
+          "display_name": "GRP_Product_Design",
+          "resource_id": "g038",
+          "frequency": 0.3846,
+          "absolute_count": 5,
+          "suggested_package_display_name": "Product Design",
+          "suggested_package_identifier": "AP_Product_Design",
+          "message": "Held by 5 of 13 members (38.5%) in the Product cohort — a consistent subset, not a tenant-wide baseline. Likely a real sub-team. Consider a dedicated access package: AP_Product_Design."
+        }
+      ],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "QA Employee Standard",
+      "system_identifier": "AP_QA_Employee",
+      "cohort": {
+        "department": "QA",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 11,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_QA_Users",
+          "resource_id": "g016",
+          "frequency": 1.0,
+          "absolute_count": 11,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_QA_Users",
+          "resource_id": "g016",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_AllEngineers_2020",
+          "resource_id": "g046",
+          "reason": "Legacy naming pattern"
+        }
+      ],
+      "sub_role_candidates": [
+        {
+          "type": "SPECIALIST",
+          "display_name": "GRP_QA_Automation",
+          "resource_id": "g036",
+          "frequency": 0.3636,
+          "absolute_count": 4,
+          "suggested_package_display_name": "QA Automation",
+          "suggested_package_identifier": "AP_QA_Automation",
+          "message": "Held by 4 of 11 members (36.4%) in the QA cohort — a consistent subset, not a tenant-wide baseline. Likely a real sub-team. Consider a dedicated access package: AP_QA_Automation."
+        }
+      ],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Sales Contractor Standard",
+      "system_identifier": "AP_Sales_Contractor",
+      "cohort": {
+        "department": "Sales",
+        "employment_type": "Contractor"
+      },
+      "cohort_size": 7,
+      "direct_entitlements": [],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [],
+      "policy_violations": [
+        {
+          "type": "POLICY_VIOLATION",
+          "display_name": "GRP_Sales_Users",
+          "resource_id": "g018",
+          "frequency": 0.5714,
+          "absolute_count": 4,
+          "confidence_before_rejection": "COMMON",
+          "message": "Rejected by entitlement model: Contractor cohort cannot hold 'GRP_Sales_Users' (Sales department — Employee only). Permitted for: Employee. Frequency was 57.1% (COMMON) — high frequency indicates a real tenant violation. Cross-reference Validation Engine findings."
+        }
+      ],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Sales Employee Standard",
+      "system_identifier": "AP_Sales_Employee",
+      "cohort": {
+        "department": "Sales",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 27,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Sales_Users",
+          "resource_id": "g018",
+          "frequency": 1.0,
+          "absolute_count": 27,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Sales_CRM_Core",
+          "resource_id": "g029",
+          "frequency": 0.6296,
+          "absolute_count": 17,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_Sales_Users",
+          "resource_id": "g018",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_Sales_CRM_Core",
+          "resource_id": "g029",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        },
+        {
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_2"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Software Engineering Contractor Standard",
+      "system_identifier": "AP_Software Engineering_Contractor",
+      "cohort": {
+        "department": "Software Engineering",
+        "employment_type": "Contractor"
+      },
+      "cohort_size": 6,
+      "direct_entitlements": [],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        }
+      ],
+      "not_included": [],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    },
+    {
+      "display_name": "Software Engineering Employee Standard",
+      "system_identifier": "AP_Software Engineering_Employee",
+      "cohort": {
+        "department": "Software Engineering",
+        "employment_type": "Employee"
+      },
+      "cohort_size": 32,
+      "direct_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_SoftwareEngineering_Users",
+          "resource_id": "g012",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_SWE_ProdDeploy",
+          "resource_id": "g026",
+          "frequency": 0.625,
+          "absolute_count": 20,
+          "confidence": "COMMON",
+          "privileged": false,
+          "policy_validated": true
+        }
+      ],
+      "inherited_entitlements": [
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "effective_entitlements": [
+        {
+          "display_name": "GRP_SoftwareEngineering_Users",
+          "resource_id": "g012",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_SWE_ProdDeploy",
+          "resource_id": "g026",
+          "source": "direct"
+        },
+        {
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "source": "inherited",
+          "provided_by": "AP_Corporate_Standard"
+        },
+        {
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        },
+        {
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "source": "inherited",
+          "provided_by": "AP_Shared_Cluster_1"
+        }
+      ],
+      "not_included": [
+        {
+          "display_name": "GRP_IT_Admin",
+          "resource_id": "g041",
+          "reason": "Privileged resource"
+        },
+        {
+          "display_name": "GRP_Office365_2018",
+          "resource_id": "g044",
+          "reason": "Legacy naming pattern"
+        },
+        {
+          "display_name": "GRP_AllEngineers_2020",
+          "resource_id": "g046",
+          "reason": "Legacy naming pattern"
+        }
+      ],
+      "sub_role_candidates": [],
+      "policy_violations": [],
+      "excluded_privileged": []
+    }
+  ],
+  "shared_packages": [
+    {
+      "display_name": "Corporate Standard",
+      "system_identifier": "AP_Corporate_Standard",
+      "rationale": "Entitlements appearing across 17 cohorts spanning 14 departments: Customer Success, Cybersecurity, Data Engineering, Data Science, Facilities, Finance, HR, Legal, Marketing, Operations, Product, QA, Sales, Software Engineering.",
+      "recommended_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_All_Staff",
+          "resource_id": "g001",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Customer Success_Contractor",
+            "AP_Customer Success_Employee",
+            "AP_Cybersecurity_Employee",
+            "AP_Data Engineering_Employee",
+            "AP_Data Science_Employee",
+            "AP_Facilities_Employee",
+            "AP_Finance_Employee",
+            "AP_HR_Employee",
+            "AP_Legal_Employee",
+            "AP_Marketing_Employee",
+            "AP_Operations_Employee",
+            "AP_Product_Employee",
+            "AP_QA_Employee",
+            "AP_Sales_Contractor",
+            "AP_Sales_Employee",
+            "AP_Software Engineering_Contractor",
+            "AP_Software Engineering_Employee"
+          ]
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Company_Email",
+          "resource_id": "g003",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Customer Success_Contractor",
+            "AP_Customer Success_Employee",
+            "AP_Cybersecurity_Employee",
+            "AP_Data Engineering_Employee",
+            "AP_Data Science_Employee",
+            "AP_Facilities_Employee",
+            "AP_Finance_Employee",
+            "AP_HR_Employee",
+            "AP_Legal_Employee",
+            "AP_Marketing_Employee",
+            "AP_Operations_Employee",
+            "AP_Product_Employee",
+            "AP_QA_Employee",
+            "AP_Sales_Contractor",
+            "AP_Sales_Employee",
+            "AP_Software Engineering_Contractor",
+            "AP_Software Engineering_Employee"
+          ]
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_MFA_Required",
+          "resource_id": "g002",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Customer Success_Contractor",
+            "AP_Customer Success_Employee",
+            "AP_Cybersecurity_Employee",
+            "AP_Data Engineering_Employee",
+            "AP_Data Science_Employee",
+            "AP_Facilities_Employee",
+            "AP_Finance_Employee",
+            "AP_HR_Employee",
+            "AP_Legal_Employee",
+            "AP_Marketing_Employee",
+            "AP_Operations_Employee",
+            "AP_Product_Employee",
+            "AP_QA_Employee",
+            "AP_Sales_Contractor",
+            "AP_Sales_Employee",
+            "AP_Software Engineering_Contractor",
+            "AP_Software Engineering_Employee"
+          ]
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_VPN_Access",
+          "resource_id": "g004",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Customer Success_Contractor",
+            "AP_Customer Success_Employee",
+            "AP_Cybersecurity_Employee",
+            "AP_Data Engineering_Employee",
+            "AP_Data Science_Employee",
+            "AP_Facilities_Employee",
+            "AP_Finance_Employee",
+            "AP_HR_Employee",
+            "AP_Legal_Employee",
+            "AP_Marketing_Employee",
+            "AP_Operations_Employee",
+            "AP_Product_Employee",
+            "AP_QA_Employee",
+            "AP_Sales_Contractor",
+            "AP_Sales_Employee",
+            "AP_Software Engineering_Contractor",
+            "AP_Software Engineering_Employee"
+          ]
+        }
+      ],
+      "consumed_by": [
+        "AP_Customer Success_Contractor",
+        "AP_Customer Success_Employee",
+        "AP_Cybersecurity_Employee",
+        "AP_Data Engineering_Employee",
+        "AP_Data Science_Employee",
+        "AP_Facilities_Employee",
+        "AP_Finance_Employee",
+        "AP_HR_Employee",
+        "AP_Legal_Employee",
+        "AP_Marketing_Employee",
+        "AP_Operations_Employee",
+        "AP_Product_Employee",
+        "AP_QA_Employee",
+        "AP_Sales_Contractor",
+        "AP_Sales_Employee",
+        "AP_Software Engineering_Contractor",
+        "AP_Software Engineering_Employee"
+      ]
+    },
+    {
+      "display_name": "Shared Cluster 1",
+      "system_identifier": "AP_Shared_Cluster_1",
+      "rationale": "Entitlements appearing across 6 cohorts spanning 6 departments: Cybersecurity, Data Engineering, Data Science, Product, QA, Software Engineering.",
+      "recommended_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Confluence_Users",
+          "resource_id": "g007",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Cybersecurity_Employee",
+            "AP_Data Engineering_Employee",
+            "AP_Data Science_Employee",
+            "AP_Product_Employee",
+            "AP_QA_Employee",
+            "AP_Software Engineering_Employee"
+          ]
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_GitHub_Enterprise",
+          "resource_id": "g005",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Cybersecurity_Employee",
+            "AP_Data Engineering_Employee",
+            "AP_Data Science_Employee",
+            "AP_Product_Employee",
+            "AP_QA_Employee",
+            "AP_Software Engineering_Employee"
+          ]
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Jira_Users",
+          "resource_id": "g006",
+          "frequency": 1.0,
+          "absolute_count": 32,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Cybersecurity_Employee",
+            "AP_Data Engineering_Employee",
+            "AP_Data Science_Employee",
+            "AP_Product_Employee",
+            "AP_QA_Employee",
+            "AP_Software Engineering_Employee"
+          ]
+        }
+      ],
+      "consumed_by": [
+        "AP_Cybersecurity_Employee",
+        "AP_Data Engineering_Employee",
+        "AP_Data Science_Employee",
+        "AP_Product_Employee",
+        "AP_QA_Employee",
+        "AP_Software Engineering_Employee"
+      ]
+    },
+    {
+      "display_name": "Shared Cluster 2",
+      "system_identifier": "AP_Shared_Cluster_2",
+      "rationale": "Entitlements appearing across 4 cohorts spanning 4 departments: Customer Success, Finance, Marketing, Sales.",
+      "recommended_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_PowerBI_Viewers",
+          "resource_id": "g009",
+          "frequency": 1.0,
+          "absolute_count": 27,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Customer Success_Employee",
+            "AP_Finance_Employee",
+            "AP_Marketing_Employee",
+            "AP_Sales_Employee"
+          ]
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Salesforce_Users",
+          "resource_id": "g008",
+          "frequency": 1.0,
+          "absolute_count": 27,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Customer Success_Employee",
+            "AP_Finance_Employee",
+            "AP_Marketing_Employee",
+            "AP_Sales_Employee"
+          ]
+        }
+      ],
+      "consumed_by": [
+        "AP_Customer Success_Employee",
+        "AP_Finance_Employee",
+        "AP_Marketing_Employee",
+        "AP_Sales_Employee"
+      ]
+    },
+    {
+      "display_name": "Shared Cluster 3",
+      "system_identifier": "AP_Shared_Cluster_3",
+      "rationale": "Entitlements appearing across 4 cohorts spanning 4 departments: Facilities, HR, Legal, Operations.",
+      "recommended_entitlements": [
+        {
+          "resource_type": "group",
+          "display_name": "GRP_DocuSign_Users",
+          "resource_id": "g011",
+          "frequency": 1.0,
+          "absolute_count": 14,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Facilities_Employee",
+            "AP_HR_Employee",
+            "AP_Legal_Employee",
+            "AP_Operations_Employee"
+          ]
+        },
+        {
+          "resource_type": "group",
+          "display_name": "GRP_Workday_Users",
+          "resource_id": "g010",
+          "frequency": 1.0,
+          "absolute_count": 14,
+          "confidence": "CORE",
+          "privileged": false,
+          "policy_validated": true,
+          "shared_across_cohorts": [
+            "AP_Facilities_Employee",
+            "AP_HR_Employee",
+            "AP_Legal_Employee",
+            "AP_Operations_Employee"
+          ]
+        }
+      ],
+      "consumed_by": [
+        "AP_Facilities_Employee",
+        "AP_HR_Employee",
+        "AP_Legal_Employee",
+        "AP_Operations_Employee"
+      ]
+    }
+  ],
+  "privileged_resources": [
+    {
+      "display_name": "GRP_Cyber_Admin",
+      "resource_id": "g042",
+      "frequency": null,
+      "absolute_count": 1,
+      "confidence": null,
+      "reason": "Assignable to an Azure AD directory role."
+    },
+    {
+      "display_name": "GRP_Finance_Admin",
+      "resource_id": "g040",
+      "frequency": null,
+      "absolute_count": 2,
+      "confidence": null,
+      "reason": "Assignable to an Azure AD directory role."
+    },
+    {
+      "display_name": "GRP_HR_Admin",
+      "resource_id": "g043",
+      "frequency": null,
+      "absolute_count": 1,
+      "confidence": null,
+      "reason": "Matches privileged group naming pattern: GRP_*_Admin*"
+    },
+    {
+      "display_name": "GRP_IT_Admin",
+      "resource_id": "g041",
+      "frequency": null,
+      "absolute_count": 1,
+      "confidence": null,
+      "reason": "Matches privileged group naming pattern: GRP_*_Admin*"
+    }
+  ],
+  "skipped_cohort_resources": [],
+  "specialist_resources": [
+    {
+      "display_name": "GRP_Cyber_SOC",
+      "resource_id": "g035",
+      "frequency": 0.3636,
+      "absolute_count": 4,
+      "suggested_package_identifier": "AP_Cybersecurity_Cyber",
+      "suggested_package_display_name": "Cybersecurity Cyber",
+      "source_cohort": "Cybersecurity Employee"
+    },
+    {
+      "display_name": "GRP_DataSci_MLPlatform",
+      "resource_id": "g034",
+      "frequency": 0.3846,
+      "absolute_count": 5,
+      "suggested_package_identifier": "AP_Data Science_Datasci",
+      "suggested_package_display_name": "Data Science Datasci",
+      "source_cohort": "Data Science Employee"
+    },
+    {
+      "display_name": "GRP_Marketing_Paid",
+      "resource_id": "g037",
+      "frequency": 0.375,
+      "absolute_count": 6,
+      "suggested_package_identifier": "AP_Marketing_Paid",
+      "suggested_package_display_name": "Marketing Paid",
+      "source_cohort": "Marketing Employee"
+    },
+    {
+      "display_name": "GRP_Ops_Logistics",
+      "resource_id": "g039",
+      "frequency": 0.3571,
+      "absolute_count": 5,
+      "suggested_package_identifier": "AP_Operations_Ops",
+      "suggested_package_display_name": "Operations Ops",
+      "source_cohort": "Operations Employee"
+    },
+    {
+      "display_name": "GRP_Product_Design",
+      "resource_id": "g038",
+      "frequency": 0.3846,
+      "absolute_count": 5,
+      "suggested_package_identifier": "AP_Product_Design",
+      "suggested_package_display_name": "Product Design",
+      "source_cohort": "Product Employee"
+    },
+    {
+      "display_name": "GRP_QA_Automation",
+      "resource_id": "g036",
+      "frequency": 0.3636,
+      "absolute_count": 4,
+      "suggested_package_identifier": "AP_QA_Automation",
+      "suggested_package_display_name": "QA Automation",
+      "source_cohort": "QA Employee"
+    }
+  ],
+  "legacy_resources": [
+    {
+      "display_name": "GRP_AllEngineers_2020",
+      "resource_id": "g046",
+      "total_holders": 3,
+      "adoption_pct": 0.012,
+      "departments": [
+        "Product",
+        "QA",
+        "Software Engineering"
+      ]
+    },
+    {
+      "display_name": "GRP_Deprecated_Slack",
+      "resource_id": "g047",
+      "total_holders": 1,
+      "adoption_pct": 0.004,
+      "departments": [
+        "Marketing"
+      ]
+    },
+    {
+      "display_name": "GRP_Office365_2018",
+      "resource_id": "g044",
+      "total_holders": 2,
+      "adoption_pct": 0.008,
+      "departments": [
+        "Data Science",
+        "Software Engineering"
+      ]
+    },
+    {
+      "display_name": "GRP_OldVPN_Legacy",
+      "resource_id": "g045",
+      "total_holders": 1,
+      "adoption_pct": 0.004,
+      "departments": [
+        "Legal"
+      ]
+    }
+  ],
+  "low_adoption_resources": [],
+  "skipped_cohorts": [
+    {
+      "cohort": {
+        "department": "Data Engineering",
+        "employment_type": "Contractor"
+      },
+      "reason": "cohort_too_small",
+      "size": 3
+    },
+    {
+      "cohort": {
+        "department": "Data Science",
+        "employment_type": "Contractor"
+      },
+      "reason": "cohort_too_small",
+      "size": 3
+    },
+    {
+      "cohort": {
+        "department": "Facilities",
+        "employment_type": "Vendor"
+      },
+      "reason": "cohort_too_small",
+      "size": 2
+    },
+    {
+      "cohort": {
+        "department": "Finance",
+        "employment_type": "Contractor"
+      },
+      "reason": "cohort_too_small",
+      "size": 3
+    },
+    {
+      "cohort": {
+        "department": "Marketing",
+        "employment_type": "Contractor"
+      },
+      "reason": "cohort_too_small",
+      "size": 3
+    },
+    {
+      "cohort": {
+        "department": "Operations",
+        "employment_type": "Contractor"
+      },
+      "reason": "cohort_too_small",
+      "size": 2
+    },
+    {
+      "cohort": {
+        "department": "Operations",
+        "employment_type": "Vendor"
+      },
+      "reason": "cohort_too_small",
+      "size": 1
+    },
+    {
+      "cohort": {
+        "department": "Product",
+        "employment_type": "Contractor"
+      },
+      "reason": "cohort_too_small",
+      "size": 2
+    },
+    {
+      "cohort": {
+        "department": "QA",
+        "employment_type": "Contractor"
+      },
+      "reason": "cohort_too_small",
+      "size": 2
+    },
+    {
+      "cohort": {
+        "department": "Software Engineering",
+        "employment_type": "Intern"
+      },
+      "reason": "cohort_too_small",
+      "size": 2
+    }
+  ]
+}

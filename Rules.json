@@ -1,0 +1,110 @@
+{
+  "_comment": "Rules.json \u2014 Dataset 3 entitlement model. 250-user portfolio dataset.",
+  "entitlementModel": {
+    "rules": [
+      {
+        "groupPattern": "GRP_Finance_Admin*",
+        "displayNameHint": "Finance admin \u2014 privileged",
+        "permittedEmployeeTypes": [],
+        "privileged": true,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_IT_Admin*",
+        "displayNameHint": "IT admin \u2014 privileged",
+        "permittedEmployeeTypes": [],
+        "privileged": true,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_Cyber_Admin*",
+        "displayNameHint": "Cybersecurity admin \u2014 privileged",
+        "permittedEmployeeTypes": [],
+        "privileged": true,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_HR_Admin*",
+        "displayNameHint": "HR admin \u2014 privileged",
+        "permittedEmployeeTypes": [],
+        "privileged": true,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_Sales_Users*",
+        "displayNameHint": "Sales department \u2014 Employee only",
+        "permittedEmployeeTypes": [
+          "Employee"
+        ],
+        "privileged": false,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_Finance_Users*",
+        "displayNameHint": "Finance department \u2014 Employee only",
+        "permittedEmployeeTypes": [
+          "Employee"
+        ],
+        "privileged": false,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_All_Staff*",
+        "displayNameHint": "Org-wide baseline \u2014 all employment types",
+        "permittedEmployeeTypes": [
+          "Employee",
+          "Contractor",
+          "Vendor",
+          "Intern"
+        ],
+        "privileged": false,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_MFA_Required*",
+        "displayNameHint": "MFA \u2014 all employment types",
+        "permittedEmployeeTypes": [
+          "Employee",
+          "Contractor",
+          "Vendor",
+          "Intern"
+        ],
+        "privileged": false,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_Company_*",
+        "displayNameHint": "Company access \u2014 Employee and Contractor only",
+        "permittedEmployeeTypes": [
+          "Employee",
+          "Contractor"
+        ],
+        "privileged": false,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_VPN_*",
+        "displayNameHint": "VPN \u2014 Employee and Contractor only",
+        "permittedEmployeeTypes": [
+          "Employee",
+          "Contractor"
+        ],
+        "privileged": false,
+        "tierRestriction": null
+      },
+      {
+        "groupPattern": "GRP_*",
+        "displayNameHint": "All other groups \u2014 Employee only by default",
+        "permittedEmployeeTypes": [
+          "Employee"
+        ],
+        "privileged": false,
+        "tierRestriction": null
+      }
+    ],
+    "privilegedGroupPatterns": [
+      "GRP_*_Admin*",
+      "GRP_*_Privileged*"
+    ]
+  }
+}
